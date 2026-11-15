@@ -1,0 +1,568 @@
+# translation of eu.po to Euskara
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+#
+# Piarres Beobide <pi@beobide.net>, 2008.
+msgid ""
+msgstr ""
+"Project-Id-Version: eu\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-01 14:00+0000\n"
+"PO-Revision-Date: 2008-12-17 09:28+0100\n"
+"Last-Translator: Piarres Beobide <pi@beobide.net>\n"
+"Language-Team: Euskara <debian-l10n-basque@lists.debian.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.11.4\n"
+
+#: ../unattended-upgrade:384
+#, c-format
+msgid "Allowed origins are: %s"
+msgstr "Onartzen diren jatorriak: %s"
+
+#: ../unattended-upgrade:389
+#, fuzzy, c-format
+#| msgid "Initial blacklisted packages: %s"
+msgid "Initial blacklist: %s"
+msgstr "Hasierako zerrenda-beltz paketeak: %s"
+
+#: ../unattended-upgrade:395
+#, fuzzy, c-format
+#| msgid "Initial blacklisted packages: %s"
+msgid "Initial whitelist (%s): %s"
+msgstr "Hasierako zerrenda-beltz paketeak: %s"
+
+#: ../unattended-upgrade:434
+msgid "The list of kept packages can't be calculated in dry-run mode."
+msgstr ""
+
+#: ../unattended-upgrade:456
+#, c-format
+msgid "Package %s is marked to be held back."
+msgstr ""
+
+#: ../unattended-upgrade:458
+#, c-format
+msgid "Package %s is blacklisted."
+msgstr ""
+
+#: ../unattended-upgrade:462
+#, c-format
+msgid "Package %s is not on the strict whitelist."
+msgstr ""
+
+#: ../unattended-upgrade:465
+#, c-format
+msgid ""
+"Package %s is not whitelisted and it is not a dependency of a whitelisted "
+"package."
+msgstr ""
+
+#: ../unattended-upgrade:469
+#, c-format
+msgid "Package %s's origin is not trusted."
+msgstr ""
+
+#: ../unattended-upgrade:470
+#, c-format
+msgid ""
+"Package %s is kept back because a related package is kept back or due to "
+"local apt_preferences(5)."
+msgstr ""
+
+#: ../unattended-upgrade:587 ../unattended-upgrade:1317
+#: ../unattended-upgrade:2211
+#, c-format
+msgid "package %s upgradable but fails to be marked for upgrade (%s)"
+msgstr ""
+
+#: ../unattended-upgrade:686
+#, c-format
+msgid "Progress: %s %% (%s)"
+msgstr ""
+
+#: ../unattended-upgrade:908
+msgid ""
+"Checking if connection is metered is skipped. Please install python3-gi "
+"package to detect metered connections and skip downloading updates."
+msgstr ""
+
+#: ../unattended-upgrade:926
+#, c-format
+msgid ""
+"Checking if connection is metered is skipped because NetworkManager could "
+"not be queried: %s"
+msgstr ""
+
+#: ../unattended-upgrade:978
+msgid "Both MinBatteryLevel and OnlyOnACPower are set, ignoring OnlyOnACPower"
+msgstr ""
+
+#: ../unattended-upgrade:987
+#, c-format
+msgid "Invalid MinBatteryLevel \"%s\", upgrading only on AC power"
+msgstr ""
+
+#: ../unattended-upgrade:1001
+msgid "Battery charge level could not be read"
+msgstr ""
+
+#: ../unattended-upgrade:1005
+#, c-format
+msgid "Battery charge is %d%%, below %d%%"
+msgstr ""
+
+#: ../unattended-upgrade:1008
+#, c-format
+msgid "On battery power, charge is %d%%, at least %d%%"
+msgstr ""
+
+#: ../unattended-upgrade:1030
+msgid ""
+"Checking if system is running on battery is skipped. Please install "
+"powermgmt-base package to check power status and skip installing updates "
+"when the system is running on battery."
+msgstr ""
+
+#: ../unattended-upgrade:1036
+msgid "System is on metered connection, stopping"
+msgstr ""
+
+#: ../unattended-upgrade:1126 ../unattended-upgrade:1142
+#, c-format
+msgid "Unable to parse %s."
+msgstr ""
+
+#: ../unattended-upgrade:1225 ../unattended-upgrade:1388
+#: ../unattended-upgrade:2989 ../unattended-upgrade-shutdown:110
+msgid "All upgrades installed"
+msgstr "Bertsio-berritze guztiak instalatu dira"
+
+#: ../unattended-upgrade:1227 ../unattended-upgrade:1376
+msgid "Installing the upgrades failed!"
+msgstr "Huts bertsio-berritzeak instalatzean!"
+
+#: ../unattended-upgrade:1228 ../unattended-upgrade:1377
+#: ../unattended-upgrade:1669 ../unattended-upgrade:1671
+#: ../unattended-upgrade:2735 ../unattended-upgrade:2737
+#, fuzzy, c-format
+#| msgid "error message: '%s'"
+msgid "error message: %s"
+msgstr "errore mezua: '%s'"
+
+#: ../unattended-upgrade:1229 ../unattended-upgrade:1378
+#, fuzzy, c-format
+#| msgid "dpkg returned a error! See '%s' for details"
+msgid "dpkg returned a error! See %s for details"
+msgstr "dpkg-ek errore bat itzuli du! '%s' begiratu xehetasunetarako"
+
+#: ../unattended-upgrade:1262 ../unattended-upgrade:1264
+#, fuzzy, c-format
+#| msgid "Package '%s' has conffile prompt and needs to be upgraded manually"
+msgid "Package %s has conffile prompt and needs to be upgraded manually"
+msgstr ""
+"'%s' paketeak konfigurazio galderaren bat du eta eskuz bertsio-berritu behar "
+"da"
+
+#: ../unattended-upgrade:1338 ../unattended-upgrade:1339
+#: ../unattended-upgrade:2792 ../unattended-upgrade:2793
+#: ../unattended-upgrade:2795
+#, fuzzy, c-format
+#| msgid "GetArchives() failed: '%s'"
+msgid "Fetching the archives failed: %s"
+msgstr "GetArchives()-ek huts egin du: '%s'"
+
+#: ../unattended-upgrade:1668 ../unattended-upgrade:1670
+#: ../unattended-upgrade:2734 ../unattended-upgrade:2736
+#: ../unattended-upgrade:2739
+#, fuzzy
+#| msgid "dpkg returned a error! See '%s' for details"
+msgid "Apt returned an error, exiting"
+msgstr "dpkg-ek errore bat itzuli du! '%s' begiratu xehetasunetarako"
+
+#: ../unattended-upgrade:1873
+msgid ""
+"No /usr/bin/mail or /usr/sbin/sendmail, can not send mail. You probably want "
+"to install the mailx package."
+msgstr ""
+
+#: ../unattended-upgrade:1896
+msgid "[reboot required]"
+msgstr ""
+
+#: ../unattended-upgrade:1898
+msgid "[package on hold]"
+msgstr ""
+
+#: ../unattended-upgrade:1902
+#, fuzzy
+msgid ""
+"{hold_flag}{reboot_flag} unattended-upgrades result for {machine}: {result}"
+msgstr ""
+"Zaindugabeko bertsio-berritze erantzuna: %s\n"
+"\n"
+
+#: ../unattended-upgrade:1906
+#, fuzzy, c-format
+#| msgid ""
+#| "Unattended upgrade returned: %s\n"
+#| "\n"
+msgid "Unattended upgrade result: %s"
+msgstr ""
+"Zaindugabeko bertsio-berritze erantzuna: %s\n"
+"\n"
+
+#: ../unattended-upgrade:1910
+msgid ""
+"Warning: A reboot is required to complete this upgrade, or a previous one.\n"
+"\n"
+msgstr ""
+
+#: ../unattended-upgrade:1914
+#, fuzzy
+msgid "Packages that were upgraded:\n"
+msgstr "Bertsio-berritu diren paketeak: %s"
+
+#: ../unattended-upgrade:1916
+#, fuzzy
+msgid "Packages that attempted to upgrade:\n"
+msgstr "Bertsio-berritu diren paketeak: %s"
+
+#: ../unattended-upgrade:1920
+msgid "Packages with upgradable origin but kept back:\n"
+msgstr ""
+
+#: ../unattended-upgrade:1927
+#, fuzzy
+#| msgid "Packages that are upgraded: %s"
+msgid "Packages that were auto-removed:\n"
+msgstr "Bertsio-berritu diren paketeak: %s"
+
+#: ../unattended-upgrade:1931
+#, fuzzy
+#| msgid "Packages that are upgraded: %s"
+msgid "Packages that were kept from being auto-removed:\n"
+msgstr "Bertsio-berritu diren paketeak: %s"
+
+#: ../unattended-upgrade:1935
+msgid "Package installation log:"
+msgstr ""
+
+#: ../unattended-upgrade:1938
+#, fuzzy
+msgid "Unattended-upgrades log:\n"
+msgstr ""
+"Zaindugabeko bertsio-berritze erantzuna: %s\n"
+"\n"
+
+#: ../unattended-upgrade:1969
+#, fuzzy, c-format
+#| msgid "Writing dpkg log to '%s'"
+msgid "Writing dpkg log to %s"
+msgstr "Dpkg erregistroa '%s'-en idazten"
+
+#: ../unattended-upgrade:2158
+#, c-format
+msgid "Found %s, but not rebooting because non-system user %s is logged in."
+msgid_plural ""
+"Found %s, but not rebooting because non-system user %s are logged in."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../unattended-upgrade:2171
+#, c-format
+msgid "Found %s, but not rebooting because %s is logged in."
+msgid_plural "Found %s, but not rebooting because %s are logged in."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../unattended-upgrade:2234 ../unattended-upgrade:2261
+msgid "SIGNAL received, stopping package check"
+msgstr ""
+
+#: ../unattended-upgrade:2321
+#, c-format
+msgid ""
+"Keeping the following auto-removable package(s) because they include %s "
+"which is set to be kept unmodified: %s"
+msgstr ""
+
+#: ../unattended-upgrade:2328
+#, c-format
+msgid ""
+"Keeping auto-removable %s package(s) because it would also remove the "
+"following packages which should be kept in this step: %s"
+msgstr ""
+
+#: ../unattended-upgrade:2334
+#, c-format
+msgid ""
+"Keeping %s auto-removable package(s) because it would also remove the "
+"following packages which should be kept in this step: %s"
+msgstr ""
+
+#: ../unattended-upgrade:2344
+#, c-format
+msgid ""
+"Keeping the following auto-removable package(s) because they include %s "
+"which package is related to the running kernel: %s"
+msgstr ""
+
+#: ../unattended-upgrade:2427
+#, fuzzy, c-format
+#| msgid "Packages that are upgraded: %s"
+msgid "Packages that were successfully auto-removed: %s"
+msgstr "Bertsio-berritu diren paketeak: %s"
+
+#: ../unattended-upgrade:2429
+#, fuzzy, c-format
+#| msgid "Packages that are upgraded: %s"
+msgid "Packages that were kept from being auto-removed: %s"
+msgstr "Bertsio-berritu diren paketeak: %s"
+
+#: ../unattended-upgrade:2433
+#, fuzzy
+#| msgid "Installing the upgrades failed!"
+msgid "Auto-removing the packages failed!"
+msgstr "Huts bertsio-berritzeak instalatzean!"
+
+#: ../unattended-upgrade:2434
+#, fuzzy, c-format
+#| msgid "error message: '%s'"
+msgid "Error message: %s"
+msgstr "errore mezua: '%s'"
+
+#: ../unattended-upgrade:2435
+#, fuzzy, c-format
+#| msgid "dpkg returned a error! See '%s' for details"
+msgid "dpkg returned an error! See %s for details"
+msgstr "dpkg-ek errore bat itzuli du! '%s' begiratu xehetasunetarako"
+
+#: ../unattended-upgrade:2497
+#, c-format
+msgid "Could not read %s: %s"
+msgstr ""
+
+#: ../unattended-upgrade:2520
+#, c-format
+msgid "Could not save the list of kept back packages already mailed to %s: %s"
+msgstr ""
+
+#: ../unattended-upgrade:2534
+#, c-format
+msgid "Could not open %s for saving list of packages kept back."
+msgstr ""
+
+#: ../unattended-upgrade:2617
+#, fuzzy, c-format
+#| msgid "An error ocured: '%s'"
+msgid "An error occurred: %s"
+msgstr "Errore bat gertatu da: '%s'"
+
+#: ../unattended-upgrade:2621
+#, fuzzy
+#| msgid "An error ocured: '%s'"
+msgid "An error occurred"
+msgstr "Errore bat gertatu da: '%s'"
+
+#: ../unattended-upgrade:2678 ../unattended-upgrade:2682
+#, c-format
+msgid "Not running on this development release before %s"
+msgstr ""
+
+#: ../unattended-upgrade:2693 ../unattended-upgrade:2694
+msgid "Not running on the development release."
+msgstr ""
+
+#: ../unattended-upgrade:2697
+msgid "Starting unattended upgrades script"
+msgstr "Zaindugabeko bertsio-berritze script-a abiarazten"
+
+#: ../unattended-upgrade:2703
+msgid "Lock could not be acquired (another package manager running?)"
+msgstr ""
+
+#: ../unattended-upgrade:2705
+#, fuzzy
+#| msgid "Cache has broken packages, exiting"
+msgid "Cache lock can not be acquired, exiting"
+msgstr "Katxeak hondaturiko paketeak ditu, uzten"
+
+#: ../unattended-upgrade:2707
+#, fuzzy
+#| msgid "Cache has broken packages, exiting"
+msgid "Lock could not be acquired"
+msgstr "Katxeak hondaturiko paketeak ditu, uzten"
+
+#: ../unattended-upgrade:2716 ../unattended-upgrade:2717
+msgid "Unclean dpkg state detected, trying to correct"
+msgstr ""
+
+#: ../unattended-upgrade:2728
+#, c-format
+msgid ""
+"dpkg --configure -a output:\n"
+"%s"
+msgstr ""
+
+#: ../unattended-upgrade:2742 ../unattended-upgrade:2743
+#: ../unattended-upgrade:2745 ../unattended-upgrade:2934
+#: ../unattended-upgrade:2935 ../unattended-upgrade:2937
+msgid "Cache has broken packages, exiting"
+msgstr "Katxeak hondaturiko paketeak ditu, uzten"
+
+#: ../unattended-upgrade:2787
+msgid "Upgrade was interrupted"
+msgstr ""
+
+#: ../unattended-upgrade:2823
+#, fuzzy, c-format
+#| msgid "package '%s' not upgraded"
+msgid "package %s not upgraded"
+msgstr "'%s' paketea ez da bertsio-berritu"
+
+#: ../unattended-upgrade:2850
+#, c-format
+msgid "Removing unused kernel packages: %s"
+msgstr ""
+
+#: ../unattended-upgrade:2868 ../unattended-upgrade:2873
+#, fuzzy
+#| msgid "No packages found that can be upgraded unattended"
+msgid ""
+"No packages found that can be upgraded unattended and no pending auto-"
+"removals"
+msgstr "Ez da zaindugabe instalatu daitekeen paketerik aurkitu"
+
+#: ../unattended-upgrade:2899
+#, fuzzy, c-format
+#| msgid "Packages that are upgraded: %s"
+msgid "Packages that may be upgraded: %s"
+msgstr "Bertsio-berritu diren paketeak: %s"
+
+#: ../unattended-upgrade:2901
+#, fuzzy, c-format
+#| msgid "Packages that are upgraded: %s"
+msgid "Packages that will be upgraded: %s"
+msgstr "Bertsio-berritu diren paketeak: %s"
+
+#: ../unattended-upgrade:2922
+#, fuzzy, c-format
+msgid "Packages that were upgraded: %s"
+msgstr "Bertsio-berritu diren paketeak: %s"
+
+#: ../unattended-upgrade:3029
+msgid "print debug messages"
+msgstr "inprimatu arazpen mezuak"
+
+#: ../unattended-upgrade:3032
+#, fuzzy
+#| msgid "print debug messages"
+msgid "make apt/libapt print verbose debug messages"
+msgstr "inprimatu arazpen mezuak"
+
+#: ../unattended-upgrade:3037
+#, fuzzy
+#| msgid "print debug messages"
+msgid "print info messages"
+msgstr "inprimatu arazpen mezuak"
+
+#: ../unattended-upgrade:3040
+msgid "Simulation, download but do not install"
+msgstr ""
+
+#: ../unattended-upgrade:3043
+msgid "Only download, do not even try to install."
+msgstr ""
+
+#: ../unattended-upgrade:3046
+msgid ""
+"Upgrade in minimal steps (and allow interrupting with SIGTERM) (default)"
+msgstr ""
+
+#: ../unattended-upgrade:3051
+msgid "Upgrade all packages together instead of in smaller sets"
+msgstr ""
+
+#: ../unattended-upgrade:3060
+msgid "You need to be root to run this application"
+msgstr "Root izan behar zara aplikazioa hau exekutatu ahal izateko"
+
+#: ../unattended-upgrade-shutdown:85
+msgid ""
+"Unattended-upgrade in progress during shutdown, please don't turn off the "
+"computer"
+msgstr ""
+
+#: ../unattended-upgrade-shutdown:113
+msgid ""
+"Unattended-upgrades stopped. There may be upgrades left to be installed in "
+"the next run."
+msgstr ""
+
+#: ../unattended-upgrade-shutdown:204 ../unattended-upgrade-shutdown:260
+msgid "Unable to monitor PrepareForShutdown() signal, polling instead."
+msgstr ""
+
+#: ../unattended-upgrade-shutdown:207
+msgid ""
+"To enable monitoring the PrepareForShutdown() signal instead of polling "
+"please install the python3-gi package"
+msgstr ""
+
+#: ../unattended-upgrade-shutdown:263
+msgid "Maybe systemd-logind service is not running."
+msgstr ""
+
+#: ../unattended-upgrade-shutdown:286
+#, fuzzy
+#| msgid "dpkg returned a error! See '%s' for details"
+msgid "Apt returned an error thus shutdown mode is disabled"
+msgstr "dpkg-ek errore bat itzuli du! '%s' begiratu xehetasunetarako"
+
+#: ../unattended-upgrade-shutdown:288 ../unattended-upgrade-shutdown:369
+#, c-format
+msgid "error message: '%s'"
+msgstr "errore mezua: '%s'"
+
+#: ../unattended-upgrade-shutdown:304
+#, fuzzy
+msgid "Running unattended-upgrades in shutdown mode"
+msgstr ""
+"Zaindugabeko bertsio-berritze erantzuna: %s\n"
+"\n"
+
+#: ../unattended-upgrade-shutdown:325
+#, c-format
+msgid "Giving up on lockfile after %s minutes of delay"
+msgstr ""
+
+#: ../unattended-upgrade-shutdown:367
+msgid "Apt returned an error when loading configuration, using default values"
+msgstr ""
+
+#, fuzzy, python-format
+#~| msgid "Packages that are upgraded: %s"
+#~ msgid "Packages that are kept back: %s"
+#~ msgstr "Bertsio-berritu diren paketeak: %s"
+
+#, fuzzy, python-format
+#~| msgid "The URI '%s' failed to download, aborting"
+#~ msgid "The URI %s failed to download, aborting"
+#~ msgstr "Huts '%s' URIa deskargatzerakoan, uzten"
+
+#, fuzzy
+#~| msgid "Packages that are upgraded: %s"
+#~ msgid "Some packages can not be upgraded: %s"
+#~ msgstr "Bertsio-berritu diren paketeak: %s"
+
+#, fuzzy
+#~ msgid "unattended-upgrades result for '%s': '%s'"
+#~ msgstr ""
+#~ "Zaindugabeko bertsio-berritze erantzuna: %s\n"
+#~ "\n"
+
+#~ msgid "pm.GetArchives() failed"
+#~ msgstr "pm.GetArchives()-ek huts egin du"
